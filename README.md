@@ -147,7 +147,7 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Love Compatibility Calculator](https://toolz.dev/tools/love-compatibility-calculator) - Score two birth charts for romantic compatibility, with the supportive and frictional contacts listed and the weighting shown rather than hidden
 - [Moon Sign Calculator](https://toolz.dev/tools/moon-sign-calculator) - Find your Moon sign from your birth date, time and place, with the exact degree - and an honest answer when the Moon changed sign on the day you were born
 - [North Node Calculator](https://toolz.dev/tools/north-node-calculator) - Find your North and South Node signs from your birth date - the lunar nodes, read as the direction of growth and what already comes easily
-- [Part of Fortune Calculator](https://toolz.dev/tools/part-of-fortune-calculator) - Find your Part of Fortune from your exact birth time and place, using the day or night formula your chart\
+- [Part of Fortune Calculator](https://toolz.dev/tools/part-of-fortune-calculator) - Find your Part of Fortune, also called the Lot of Fortune, from your exact birth time and place, using the day or night formula your chart\
 - [Rising Sign Calculator](https://toolz.dev/tools/rising-sign-calculator) - Find your rising sign - the ascendant - from your exact birth time and place, with its exact degree and the midheaven
 - [Sun Moon Rising Sign Calculator](https://toolz.dev/tools/sun-moon-rising-sign-calculator) - Find your Sun, Moon and rising sign from your birth date, time and place, with exact degrees, Placidus houses, element balance and a reading for each placement
 - [Sun Sign Calculator](https://toolz.dev/tools/sun-sign-calculator) - Find your Sun sign from your birth date, calculated from the Sun\
@@ -787,6 +787,8 @@ A curated directory of **346+ free, browser-based tools** from [toolz.dev](https
 - [Google Fonts](https://fonts.google.com/) - Free open-source font library.
 - [Font Squirrel](https://www.fontsquirrel.com/) - Free fonts for commercial use.
 - [Fontsource](https://fontsource.org/) - Self-host open-source fonts in neatly bundled NPM packages.
+
+---
 
 ---
 
